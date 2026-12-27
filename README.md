@@ -97,7 +97,7 @@ Investigation state is stored in the `socwerk-data` Docker volume. Stop the appl
 
 ## Local development
 
-Use Python 3.13 and Node.js 22 to match CI and the Docker images. The backend package requires Python 3.11 or later.
+Use Python 3.13 and Node.js 22 (22.17 or later) to match CI and the Docker images. The backend package requires Python 3.11 or later.
 
 Install the backend and frontend dependencies:
 

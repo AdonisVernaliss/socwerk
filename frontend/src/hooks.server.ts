@@ -1,12 +1,11 @@
-import { env } from '$env/dynamic/public';
-import type { Handle } from '@sveltejs/kit';
+import { PUBLIC_API_URL } from '$app/env/public';
+import type { Handle } from '@sveltejs/kit/hooks';
 
 export const handle: Handle = async ({ event, resolve }) => {
   const response = await resolve(event);
-  const configuredApiUrl = env.PUBLIC_API_URL || 'http://localhost:8000';
   let apiOrigin = 'http://localhost:8000';
   try {
-    const parsed = new URL(configuredApiUrl);
+    const parsed = new URL(PUBLIC_API_URL);
     if (parsed.protocol === 'http:' || parsed.protocol === 'https:') apiOrigin = parsed.origin;
   } catch {
     // Keep the safe local default when deployment configuration is malformed.

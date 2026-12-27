@@ -1,6 +1,6 @@
-import { env } from '$env/dynamic/public';
+import { PUBLIC_API_URL } from '$app/env/public';
 
-export const API_BASE = env.PUBLIC_API_URL || 'http://localhost:8000';
+export const API_BASE = PUBLIC_API_URL;
 
 export class ApiError extends Error {
   constructor(

@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount, tick } from 'svelte';
-  import { api, reportUrl } from '$lib/api';
-  import { chooseLocale, translate, type MessageKey } from '$lib/i18n';
+  import { api, reportUrl } from '#lib/api.js';
+  import { chooseLocale, translate, type MessageKey } from '#lib/i18n.js';
   import type {
     Alert,
     Decision,
@@ -13,7 +13,7 @@
     ScenarioDetail,
     ScenarioSummary,
     Session
-  } from '$lib/types';
+  } from '#lib/types.js';
 
   type View = 'overview' | 'events' | 'alerts' | 'detections' | 'assets' | 'users' | 'investigation' | 'report';
 
